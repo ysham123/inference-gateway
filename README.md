@@ -1,10 +1,26 @@
-# Inference Gateway
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Inference Gateway — Rust LLM serving with adaptive batch admission" width="100%" />
+</p>
 
-[![Checks](https://github.com/ysham123/inference-gateway/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/ysham123/inference-gateway/actions/workflows/checks.yml)
+<p align="center">
+  <a href="https://github.com/ysham123/inference-gateway/actions/workflows/checks.yml"><img src="https://github.com/ysham123/inference-gateway/actions/workflows/checks.yml/badge.svg?branch=main" alt="Checks" /></a>
+  <img src="https://img.shields.io/badge/Rust-1.100-0F172A?style=flat-square&logo=rust&logoColor=FB923C" alt="Rust" />
+  <img src="https://img.shields.io/badge/OpenAI_API-SSE_Streaming-0F172A?style=flat-square&logoColor=38BDF8" alt="OpenAI Streaming" />
+  <img src="https://img.shields.io/badge/Benchmarks-Reproducible-0F172A?style=flat-square" alt="Reproducible Benchmarks" />
+</p>
+
+<p align="center">
+  <a href="#benchmark">Benchmark</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#tests">Tests</a> ·
+  <a href="benchmarks/adaptive.md">Evaluation guide</a> ·
+  <a href="benchmarks/results/adaptive-m2-pro/">Raw results &amp; chart</a>
+</p>
+
+---
 
 A Rust gateway for serving interactive chat and batch jobs on the same local LLM. It streams OpenAI-style chat completions, limits the waiting queue, and uses measured request times to decide when batch work can use the last idle model slot.
-
-[Quick start](#quick-start) · [How it works](#how-it-works) · [Evaluation guide](benchmarks/adaptive.md) · [Raw results and chart](benchmarks/results/adaptive-m2-pro/)
 
 ## Benchmark
 
